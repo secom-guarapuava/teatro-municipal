@@ -387,3 +387,11 @@ content:
       - name: credito_fotos
         label: Autoria das fotos do teatro
         type: string
+      - name: goatcounter
+        label: Contador de visitas (código do GoatCounter)
+        description: "Cole o código da conta no GoatCounter, por exemplo teatro-guarapuava, ou o endereço do painel. Deixe vazio para não contar visitas. Não usa cookies."
+        type: string
+      - name: cloudflare_token
+        label: Contador de visitas (token do Cloudflare Web Analytics, opcional)
+        description: Só se a Prefeitura preferir o Cloudflare. Cole apenas o token que aparece no trecho de código.
+        type: string
