@@ -6,4 +6,7 @@ bairro_cidade: Centro, Guarapuava – PR
 mapa_link: https://www.google.com/maps/search/?api=1&query=Teatro+Municipal+de+Guarapuava+Rua+Padre+Chagas+3130
 texto_apoio: "apoio:"
 credito_fotos: Zaca
-goatcounter: "    <script data-goatcounter=\"https://secom-guarapuava.goatcounter.com/count\"             async src=\"//gc.zgo.at/count.js\"></script>"
+goatcounter: >-
+  <script
+  data-goatcounter="https://secom-guarapuava.goatcounter.com/count"        
+  async src="//gc.zgo.at/count.js"></script>
