@@ -389,7 +389,7 @@ content:
         type: string
       - name: goatcounter
         label: Contador de visitas (código do GoatCounter)
-        description: "Cole o código da conta no GoatCounter, por exemplo teatro-guarapuava, ou o endereço do painel. Deixe vazio para não contar visitas. Não usa cookies."
+        description: https://secom-guarapuava.goatcounter.com/
         type: string
       - name: cloudflare_token
         label: Contador de visitas (token do Cloudflare Web Analytics, opcional)
