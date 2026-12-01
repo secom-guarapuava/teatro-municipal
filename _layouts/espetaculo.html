@@ -25,9 +25,9 @@ secao: programacao
 
         <ul class="espetaculo__sessoes" aria-label="Sessões">
           {%- assign _sessoes = "" | split: "" -%}
-          {%- capture _primeira -%}{{ _ini }}|{{ e.horario }}{%- endcapture -%}
+          {%- capture _primeira -%}{{ _ini }}|{% include hora-24.html h=e.horario %}{%- endcapture -%}
           {%- assign _sessoes = _sessoes | push: _primeira -%}
-          {%- for s in e.sessoes_extras -%}{%- capture _x -%}{{ s.data | date: "%Y-%m-%d" }}|{{ s.horario }}{%- endcapture -%}{%- assign _sessoes = _sessoes | push: _x -%}{%- endfor -%}
+          {%- for s in e.sessoes_extras -%}{%- capture _x -%}{{ s.data | date: "%Y-%m-%d" }}|{% include hora-24.html h=s.horario %}{%- endcapture -%}{%- assign _sessoes = _sessoes | push: _x -%}{%- endfor -%}
           {%- for s in _sessoes -%}
           {%- assign _s = s | split: "|" -%}
           {%- assign _hm = _s[1] | default: "20:00" | split: ":" -%}

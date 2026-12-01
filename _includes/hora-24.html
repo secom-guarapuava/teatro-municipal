@@ -1,0 +1,19 @@
+{%- comment -%}
+  Normaliza o horário para "HH:MM", aceite o que a equipe digitar:
+  20:00, 19:30, 20h, 19h30, 19 horas, 15 hrs. Também corrige o caso em que
+  o YAML lê 19:30 sem aspas como número (1170 minutos).
+{%- endcomment -%}
+{%- capture _hr -%}{{ include.h }}{%- endcapture -%}
+{%- assign _hr = _hr | strip | downcase -%}
+{%- if _hr != "" -%}
+{%- assign _hh = 0 -%}{%- assign _mm = 0 -%}
+{%- if _hr contains ":" or _hr contains "h" -%}
+{%- assign _ht = _hr | remove: "horas" | remove: "hora" | remove: "hrs" | remove: "min" | replace: "h", ":" | remove: " " | split: ":" -%}
+{%- assign _hh = _ht[0] | plus: 0 -%}
+{%- if _ht.size > 1 -%}{%- assign _mm = _ht[1] | plus: 0 -%}{%- endif -%}
+{%- else -%}
+{%- assign _hn = _hr | split: "." | first | plus: 0 -%}
+{%- if _hn > 24 -%}{%- assign _hh = _hn | divided_by: 60 -%}{%- assign _mm = _hn | modulo: 60 -%}{%- else -%}{%- assign _hh = _hn -%}{%- endif -%}
+{%- endif -%}
+{%- if _hh < 10 -%}0{%- endif -%}{{ _hh }}:{%- if _mm < 10 -%}0{%- endif -%}{{ _mm }}
+{%- endif -%}

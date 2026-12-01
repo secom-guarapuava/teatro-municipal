@@ -57,3 +57,14 @@ Abre em http://localhost:4000.
 - Tipografia: Bodoni Moda só em palavras curtas e grandes; Newsreader nas frases; Hanken Grotesk na interface; League Gothic nos cartazes.
 - Cartaz padrão: papel creme, moldura dupla, foto em arco (como as janelas da fachada) em preto e branco, faixa colorida e logo da Secretaria de Cultura com "apoio:".
 - Fotos do prédio: Zaca. Fotos de artistas: Pexels (ver CREDITOS.md).
+
+## Contador de visitas
+
+O site já está preparado para o GoatCounter, que é gratuito e não usa cookies, então não precisa de aviso da LGPD.
+
+1. Crie a conta em https://www.goatcounter.com/signup e escolha um código, por exemplo `teatro-guarapuava`.
+2. No painel, em **Contatos e aviso do topo**, cole esse código em **Contador de visitas (código do GoatCounter)** e salve.
+3. Em uns 2 minutos o site começa a contar. Os números ficam em `https://<código>.goatcounter.com`.
+
+O contador só conta dali em diante. A página do gerador de cartazes, que é da equipe, não entra na contagem.
+Se a Prefeitura preferir o Cloudflare Web Analytics, use o campo do token no mesmo menu.

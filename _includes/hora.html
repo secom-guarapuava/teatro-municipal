@@ -1,2 +1,3 @@
-{%- assign _h = include.h | default: "" | strip | split: ":" -%}
-{%- if _h.size > 0 -%}{%- assign _hh = _h[0] | plus: 0 -%}{%- if _h[1] and _h[1] != "00" -%}{{ _hh }}h{{ _h[1] }}{%- else -%}{{ _hh }}h{%- endif -%}{%- endif -%}
+{%- capture _h24 -%}{% include hora-24.html h=include.h %}{%- endcapture -%}
+{%- assign _hp = _h24 | strip | split: ":" -%}
+{%- if _hp.size > 0 -%}{%- assign _hh = _hp[0] | plus: 0 -%}{%- if _hp[1] and _hp[1] != "00" -%}{{ _hh }}h{{ _hp[1] }}{%- else -%}{{ _hh }}h{%- endif -%}{%- endif -%}

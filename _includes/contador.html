@@ -1,0 +1,16 @@
+{%- comment -%}
+  Contador de visitas. Fica desligado até alguém preencher o código no painel
+  (Contatos e aviso do topo). Aceita o código do GoatCounter ("teatro-guarapuava")
+  ou o endereço inteiro do painel ("https://teatro-guarapuava.goatcounter.com").
+  Nenhum dos dois usa cookies. A página interna da equipe (gerador de cartazes) não é contada.
+{%- endcomment -%}
+{%- unless page.sem_indexar -%}
+{%- assign _gc = site.data.geral.goatcounter | default: "" | strip | downcase | remove: "https://" | remove: "http://" | split: "." | first | split: "/" | first | strip -%}
+{%- if _gc and _gc != "" -%}
+<script data-goatcounter="https://{{ _gc }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif -%}
+{%- assign _cf = site.data.geral.cloudflare_token | default: "" | strip -%}
+{%- if _cf != "" -%}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ _cf | escape }}"}'></script>
+{%- endif -%}
+{%- endunless -%}
