@@ -20,7 +20,7 @@ cor_luz: Tijolo
 resumo: >-
   "As vozes de hoje cantam as memórias de ontem: um encontro entre gerações
   através da música."
-ingresso_tipo: Gratuito, com retirada de ingresso
+ingresso_tipo: Entrada franca
 ingresso_link: https://www.even3.com.br/coral-811518/
 ingresso_info: Ingresso solidário com doação de um brinquedo novo ou 1kg de alimento
 acessibilidade: sim
