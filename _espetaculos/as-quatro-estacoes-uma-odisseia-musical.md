@@ -16,7 +16,7 @@ resumo: >-
   A música tem o poder de nos transportar por diferentes tempos, lugares e
   emoções. E neste Natal, o Teatro Municipal Marina Karam Primak será palco de
   uma experiência musical especial!
-ingresso_tipo: Gratuito, com retirada de ingresso
+ingresso_tipo: Entrada franca
 ingresso_link: https://www.even3.com.br/concerto-4-estacoes-811537/
 ingresso_info: Ingresso solidário com doação de um brinquedo novo ou 1kg de alimento
 ficha_tecnica: Quarteto Guarapuava
