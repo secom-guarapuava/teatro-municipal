@@ -19,7 +19,7 @@ resumo: >2-
   Prepare-se para viver uma experiência emocionante com JOY – A Verdadeira
   Alegria, um espetáculo especial de Natal apresentado pela Igreja Comunidade
   Vida.
-ingresso_tipo: Gratuito, com retirada de ingresso
+ingresso_tipo: Ingresso solidário
 ingresso_link: https://www.even3.com.br/evento-joy-811542/
 ingresso_info: Ingresso solidário com doação de um brinquedo novo ou 1kg de alimento
 acessibilidade: sim
